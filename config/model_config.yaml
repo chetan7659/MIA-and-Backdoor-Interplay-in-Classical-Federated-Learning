@@ -1,0 +1,4 @@
+# Model config (classical models)
+input_dim: 784   # example for flattened 28x28
+num_classes: 10
+regularization: 0.0

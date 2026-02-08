@@ -1,0 +1,8 @@
+# Federated learning config
+num_clients: 10
+clients_per_round: 5
+local_epochs: 1
+batch_size: 32
+learning_rate: 0.01
+model_type: "logistic_regression"
+aggregation: "fedavg"

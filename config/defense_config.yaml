@@ -1,0 +1,6 @@
+# Defense config options
+use_dp: false
+dp_noise_multiplier: 1.0
+clip_norm: 1.0
+robust_aggregator: "trimmed_mean"  # options: fedavg, trimmed_mean, median, krum
+trim_fraction: 0.1
